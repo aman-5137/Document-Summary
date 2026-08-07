@@ -1,2 +1,2 @@
-langchain
-googlegenai
+langchain[google-genai]
+python-dotenv
