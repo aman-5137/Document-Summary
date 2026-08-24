@@ -15,8 +15,6 @@ app.add_middleware(
 )
 
 app.include_router(summarize_router, prefix="/api")
-
-
 @app.get("/")
 def health_check():
     return {"status": "ok", "service": "document-summarizer"}
